@@ -1,6 +1,6 @@
 <p align="center">
   <strong><sub>
-    <a href="https://github.com/sungsun0/">main</a> ⠀<a href="https://sungsun0.github.io/sung_sun0/">gitpages</a> ⠀<a href="https://sungsun0.atabook.org/">新book</a>
+    <a href="https://github.com/sungsun0/">main</a> ⠀<a href="https://pronouns.cc/@jeff-satur">prns.cc</a> ⠀<a href="https://sungsun0.atabook.org/">新book</a>
   </sub></strong>
   
 <div align="center">
